@@ -57,8 +57,8 @@ export const inter = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Gaffic",
-  description: "A Frontend Solution for all",
+  title: "Gaffick — Independent design partner",
+  description: "Gaffick is a small, senior design studio for teams building what matters next.",
 };
 
 export default function RootLayout({
